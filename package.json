@@ -1,0 +1,22 @@
+{
+  "name": "bookstore",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build"
+  },
+  "keywords": [
+    "mern",
+    "bookstore"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "MERN Bookstore project",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
